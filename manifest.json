@@ -1,0 +1,29 @@
+
+{
+  "manifest_version": 3,
+  "name": "midnight-chrome",
+  "version": "1.0.0",
+  "description": "minimalism. monochrome. customization.",
+  "author": "helltly",
+  "theme": {
+    "colors": {
+      "frame": [10, 10, 10],
+      "frame_inactive": [15, 15, 15],
+      "toolbar": [18, 18, 18],
+      "tab_text": [240, 240, 240],
+      "tab_background_text": [150, 150, 150],
+      "bookmark_text": [210, 210, 210],
+      "ntp_background": [10, 10, 10],
+      "ntp_text": [240, 240, 240],
+      "omnibox_background": [24, 24, 24],
+      "omnibox_text": [230, 230, 230],
+      "button_background": [18, 18, 18]
+    },
+    "tints": {
+      "buttons": [-1, 0, 0.8]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1
+    }
+  }
+}

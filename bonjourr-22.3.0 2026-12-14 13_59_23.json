@@ -1,0 +1,238 @@
+{
+  "about": {
+    "browser": "chrome",
+    "version": "22.3.0"
+  },
+  "advanced": {
+    "altMode": true,
+    "escKey": true
+  },
+  "showall": true,
+  "lang": "en",
+  "dark": "enable",
+  "favicon": "",
+  "tabtitle": "dev/null",
+  "greeting": "",
+  "greetingsize": "3",
+  "greetingsmode": "auto",
+  "pagegap": 0,
+  "pagewidth": 2200,
+  "time": true,
+  "main": false,
+  "dateformat": "auto",
+  "quicklinks": true,
+  "textShadow": 0,
+  "announcements": "major",
+  "review": -1,
+  "css": "body::before {\n    content: \"/\\\\_/\\\\\\A( o.o )\\A> ^ <\";\n    white-space: pre;\n    position: fixed;\n    top: 30px;\n    left: 30px;\n    font-family: \"JetBrains Mono\", monospace;\n    font-size: 18px;\n    font-weight: normal;\n    letter-spacing: 0;\n    line-height: 1.2;\n    text-align: center;\n    color: #ffffff;\n    z-index: 10;\n    pointer-events: none;\n}",
+  "hide": {
+    "settingsicon": true
+  },
+  "linkstyle": "small",
+  "linktitles": false,
+  "linkbackgrounds": false,
+  "linknewtab": false,
+  "linksrow": 6,
+  "linkiconradius": 1.1,
+  "linkgroups": {
+    "on": false,
+    "selected": "",
+    "groups": [
+      "default"
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "color",
+    "fadein": 600,
+    "blur": 15,
+    "bright": 0.8,
+    "frequency": "hour",
+    "color": "#080808",
+    "urls": "",
+    "images": "bonjourr-images-daylight",
+    "videos": "bonjourr-videos-daylight",
+    "mute": true,
+    "queries": {},
+    "texture": {
+      "type": "none"
+    }
+  },
+  "clock": {
+    "size": 1,
+    "ampm": false,
+    "analog": false,
+    "seconds": false,
+    "ampmlabel": false,
+    "ampmposition": "top-left",
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "none",
+    "hands": "modern",
+    "shape": "round",
+    "border": "#ffff",
+    "background": "#fff2"
+  },
+  "weather": {
+    "city": "Alvorada",
+    "unit": "metric",
+    "show_unit": false,
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "auto",
+    "temperature": "actual",
+    "geolocation": "approximate"
+  },
+  "greetingscustom": {
+    "morning": "",
+    "afternoon": "",
+    "evening": "",
+    "night": ""
+  },
+  "notes": {
+    "on": false,
+    "width": 40,
+    "opacity": 0.1,
+    "align": "left",
+    "text": "## Edit this note!\n\n[ ] With markdown titles, lists, and checkboxes\n\n[ ] Learn more on https://bonjourr.fr/docs/overview#notes"
+  },
+  "searchbar": {
+    "on": false,
+    "opacity": 0.1,
+    "newtab": false,
+    "suggestions": true,
+    "engine": "default",
+    "request": "",
+    "placeholder": ""
+  },
+  "quotes": {
+    "on": false,
+    "type": "classic",
+    "frequency": "day",
+    "author": false,
+    "last": 1797240346016
+  },
+  "pomodoro": {
+    "on": false,
+    "mode": "pomodoro",
+    "pause": 0,
+    "end": 0,
+    "timeFor": {
+      "pomodoro": 1500,
+      "break": 300,
+      "longbreak": 1200
+    },
+    "focus": false,
+    "sound": true,
+    "volume": 0.7,
+    "alarm": "marimba",
+    "history": []
+  },
+  "font": {
+    "color": "#ffffff",
+    "size": "16.35",
+    "family": "JetBrains Mono",
+    "system": false,
+    "weightlist": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "weight": "100"
+  },
+  "supporters": {
+    "enabled": true,
+    "closedMonth": 12
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "single": {
+        "grid": [
+          [
+            "time"
+          ],
+          [
+            "quicklinks"
+          ]
+        ],
+        "items": {}
+      }
+    }
+  },
+  "linksdemdjj": {
+    "_id": "linksdemdjj",
+    "icon": {
+      "type": "url",
+      "value": "https://api.iconify.design/lucide/message-circle.svg?color=%23ffffff"
+    },
+    "order": 1,
+    "parent": "",
+    "title": "discord",
+    "url": "https://discord.com/app"
+  },
+  "linksempnbm": {
+    "_id": "linksempnbm",
+    "icon": {
+      "type": "url",
+      "value": "https://api.iconify.design/lucide/package.svg?color=%23ffffff"
+    },
+    "order": 4,
+    "parent": "",
+    "title": "npm",
+    "url": "https://npmjs.com"
+  },
+  "linksgfdban": {
+    "_id": "linksgfdban",
+    "icon": {
+      "type": "url",
+      "value": "https://api.iconify.design/lucide/youtube.svg?color=%23ffffff"
+    },
+    "order": 2,
+    "parent": "",
+    "title": "youtube",
+    "url": "https://youtube.com"
+  },
+  "linksiihnjf": {
+    "_id": "linksiihnjf",
+    "icon": {
+      "type": "url",
+      "value": "https://api.iconify.design/lucide/code-xml.svg?color=%23ffffff"
+    },
+    "order": 5,
+    "parent": "",
+    "title": "dev docs",
+    "url": "https://developer.mozilla.org"
+  },
+  "linkskdclbq": {
+    "_id": "linkskdclbq",
+    "icon": {
+      "type": "url",
+      "value": "https://api.iconify.design/lucide/github.svg?color=%23ffffff"
+    },
+    "order": 0,
+    "parent": "",
+    "title": "github",
+    "url": "https://github.com"
+  },
+  "linksmdceme": {
+    "_id": "linksmdceme",
+    "icon": {
+      "type": "url",
+      "value": "https://api.iconify.design/simple-icons/openai.svg?color=%23ffffff"
+    },
+    "order": 3,
+    "parent": "",
+    "title": "chatgpt",
+    "url": "https://chatgpt.com"
+  }
+}
